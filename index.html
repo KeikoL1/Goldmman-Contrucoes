@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GOLDMANN | Construção Civil e Reformas</title>
+
+<meta name="description" content="GOLDMANN - Construção civil, reformas, obras industriais, hospitalares e infraestrutura.">
+<meta name="keywords" content="construção civil, reformas, obras industriais, hospitalares, construtora São Paulo">
+<meta name="author" content="GOLDMANN">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div id="loader">
+  <div class="loader-content">
+    <span>GOLDMANN</span>
+  </div>
+</div>
+
+<header id="header">
+  <h1>GOLDMANN</h1>
+  <nav>
+    <a href="#services">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contact">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+    <section id="sobre" class="hidden">
+  <h2>Sobre a GOLDMANN</h2>
+
+  <div class="sobre-container">
+    <p>
+      A GOLDMANN atua no setor da construção civil com foco em excelência,
+      qualidade e compromisso com resultados. Com uma equipe altamente capacitada
+      e experiência consolidada em obras de diferentes complexidades, entregamos
+      soluções eficientes e seguras.
+    </p>
+
+    <p>
+      Nosso diferencial está na união entre tecnologia, planejamento e execução
+      precisa, garantindo alto padrão técnico em cada projeto realizado.
+      Atuamos com responsabilidade, transparência e foco total na satisfação
+      dos nossos clientes.
+
+  </div>
+</section>
+
+<section class="stats hidden">
+  <div class="stats-container">
+
+    <div class="stat">
+      <h3>+10</h3>
+      <p>Anos de experiência</p>
+    </div>
+
+    <div class="stat">
+      <h3>+100</h3>
+      <p>Projetos executados</p>
+    </div>
+
+    <div class="stat">
+      <h3>100%</h3>
+      <p>Qualidade</p>
+    </div>
+
+    <div class="stat">
+      <h3>Alto</h3>
+      <p>Padrão técnico</p>
+    </div>
+
+
+  </div>
+</section>
+  
+  <h2>Especialistas em Obras de Alto Padrão</h2>
+</section>
+
+<section id="services" class="hidden">
+  <h2>Serviços</h2>
+  <div class="grid">
+    <div class="card">Reformas</div>
+    <div class="card">Construção Civil</div>
+    <div class="card">Hospitalares</div>
+    <div class="card">Industriais</div>
+    <div class="card">Comerciais</div>
+    <div class="card">Hipermercados</div>
+    <div class="card">Residências</div>
+    <div class="card">Recuperações Estruturais</div>
+
+  </div>
+</section>
+
+<section id="projetos" class="hidden">
+  <h2>Projetos</h2>
+
+  <div class="projetos-grid">
+
+      <div class="projeto-card" onclick="openModal('img/projeto1.jpeg')">
+      <img src="img/projeto1.jpeg">
+      <div class="overlay">
+        <h3>Estrutura em Concreto Armado</h3>
+        <p>Execução técnica com alto controle estrutural.</p>
+      </div>
+    </div>
+
+      <div class="projeto-card" onclick="openModal('img/projeto2.jpeg')">
+      <img src="img/projeto2.jpeg">
+      <div class="overlay">
+        <h3>Armação Estrutural</h3>
+        <p>Montagem de ferragens com precisão e segurança.</p>
+      </div>
+    </div>
+
+    <div class="projeto-card" onclick="openModal('img/projeto3.jpg')">
+      <img src="img/projeto3.jpg">
+      <div class="overlay">
+        <h3>Obra Residencial</h3>
+        <p>Execução completa com foco em acabamento e qualidade.</p>
+      </div>
+    </div>
+
+    <div class="projeto-card" onclick="openModal('img/projeto4.jpg')">
+      <img src="img/projeto4.jpg">
+      <div class="overlay">
+        <h3>Infraestrutura Viária</h3>
+        <p>Recuperação e execução de pavimentação urbana.</p>
+      </div>
+    </div>
+
+    <div class="projeto-card" onclick="openModal('img/projeto5.jpg')">
+      <img src="img/projeto5.jpg">
+      <div class="overlay">
+        <h3>Fundação Estrutural</h3>
+        <p>Preparação de base e execução de fundações profundas.</p>
+      </div>
+    </div>
+
+    <div class="projeto-card" onclick="openModal('img/projeto6.jpg')">
+      <img src="img/projeto6.jpg">
+      <div class="overlay">
+        <h3><strong>Autopista Fernão Dias</strong></h3>
+        <p>Obra na Fernão Dias, BR-381 que interliga as cidades de São Paulo e Belo Horizonte.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Fale Conosco</h2>
+
+  <form onsubmit="sendForm(event)">
+    <input type="text" placeholder="Nome" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Mensagem"></textarea>
+    <button>Enviar</button>
+  </form>
+</section>
+
+<a href="https://wa.me/5511992576561" class="whatsapp">💬</a>
+
+<script src="js/script.js"></script>
+
+
+<div id="modal" onclick="closeModal()">
+  <img id="modal-img">
+</div>
+
+</body>
+</html>
